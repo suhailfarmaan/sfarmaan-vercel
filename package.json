@@ -10,5 +10,8 @@
   "devDependencies": {
     "content-wind": "latest",
     "nuxt": "latest"
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
   }
 }
